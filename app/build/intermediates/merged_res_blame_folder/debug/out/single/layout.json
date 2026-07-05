@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.antigravity.realestate.app-mergeDebugResources-37:/layout/activity_register.xml",
+        "source": "com.antigravity.realestate.app-main-40:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-mergeDebugResources-37:/layout/item_property.xml",
+        "source": "com.antigravity.realestate.app-main-40:/layout/item_property.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-mergeDebugResources-37:/layout/activity_login.xml",
+        "source": "com.antigravity.realestate.app-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-mergeDebugResources-37:/layout/activity_main.xml",
+        "source": "com.antigravity.realestate.app-main-40:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-mergeDebugResources-37:/layout/fragment_property_list.xml",
+        "source": "com.antigravity.realestate.app-main-40:/layout/fragment_property_list.xml"
+    }
+]

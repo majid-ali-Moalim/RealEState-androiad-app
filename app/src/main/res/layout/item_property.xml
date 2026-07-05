@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/spacing_sm"
+    app:cardCornerRadius="@dimen/card_corner_radius"
+    app:cardElevation="@dimen/card_elevation">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/spacing_md">
+
+        <!-- Property Image -->
+        <ImageView
+            android:id="@+id/iv_property_image"
+            android:layout_width="@dimen/property_thumbnail_size"
+            android:layout_height="@dimen/property_thumbnail_size"
+            android:scaleType="centerCrop"
+            android:background="@color/gray_200"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@android:drawable/ic_menu_gallery"/>
+
+        <!-- Property Title -->
+        <TextView
+            android:id="@+id/tv_property_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_md"
+            android:layout_marginEnd="@dimen/spacing_md"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:maxLines="2"
+            android:ellipsize="end"
+            app:layout_constraintStart_toEndOf="@id/iv_property_image"
+            app:layout_constraintEnd_toStartOf="@id/btn_favorite"
+            app:layout_constraintTop_toTopOf="@id/iv_property_image"
+            tools:text="Beautiful 3BR House"/>
+
+        <!-- Property Price -->
+        <TextView
+            android:id="@+id/tv_property_price"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary"
+            app:layout_constraintStart_toStartOf="@id/tv_property_title"
+            app:layout_constraintEnd_toEndOf="@id/tv_property_title"
+            app:layout_constraintTop_toBottomOf="@id/tv_property_title"
+            tools:text="$250K"/>
+
+        <!-- Property Type -->
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_property_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xs"
+            android:textSize="12sp"
+            app:chipBackgroundColor="@color/surface_variant"
+            app:chipCornerRadius="12dp"
+            app:chipMinHeight="24dp"
+            app:layout_constraintStart_toStartOf="@id/tv_property_title"
+            app:layout_constraintTop_toBottomOf="@id/tv_property_price"
+            tools:text="House"/>
+
+        <!-- Favorite Button -->
+        <ImageButton
+            android:id="@+id/btn_favorite"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/btn_star"
+            android:contentDescription="@string/nav_favorites"
+            app:tint="@color/gray_400"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

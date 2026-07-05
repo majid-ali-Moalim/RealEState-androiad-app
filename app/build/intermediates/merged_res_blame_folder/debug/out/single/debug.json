@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.antigravity.realestate.app-pngs-34:/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.antigravity.realestate.app-main-40:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.antigravity.realestate.app-main-40:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-merged_res-38:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-main-40:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-merged_res-38:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-main-40:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-merged_res-38:\\layout_item_property.xml.flat",
+        "source": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-main-40:\\layout\\item_property.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.antigravity.realestate.app-main-40:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-merged_res-38:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-main-40:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.antigravity.realestate.app-main-40:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.antigravity.realestate.app-main-40:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-merged_res-38:\\color_bottom_nav_color.xml.flat",
+        "source": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-main-40:\\color\\bottom_nav_color.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.antigravity.realestate.app-main-40:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.antigravity.realestate.app-main-40:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-merged_res-38:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-main-40:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-merged_res-38:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-main-40:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.antigravity.realestate.app-main-40:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.antigravity.realestate.app-main-40:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.antigravity.realestate.app-main-40:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.antigravity.realestate.app-main-40:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.antigravity.realestate.app-main-40:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-merged_res-38:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-main-40:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.antigravity.realestate.app-merged_res-38:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.antigravity.realestate.app-main-40:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-merged_res-38:\\layout_fragment_property_list.xml.flat",
+        "source": "C:\\Users\\KCT\\.gradle\\daemon\\9.0-milestone-1\\com.antigravity.realestate.app-main-40:\\layout\\fragment_property_list.xml"
+    }
+]
